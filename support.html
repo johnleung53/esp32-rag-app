@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESP32 全能AI助手 — 支援 | Support</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang HK","Microsoft JhengHei",sans-serif;max-width:720px;margin:0 auto;padding:24px 16px;line-height:1.7;color:#222}
+h1{font-size:22px}h2{font-size:18px;margin-top:28px}
+</style>
+</head>
+<body>
+<h1>ESP32 全能AI助手 — 支援</h1>
+
+<h2>簡介</h2>
+<p>ESP32 全能AI助手是一款 ESP32 參考問答程式：你問有關 ESP32 的問題，程式會喺 Espressif 官方文件（ESP32 數據手冊、技術參考手冊、ESP-IDF 程式指南、Arduino-ESP32 官方文件）入面搵出相關段落，再由人工智能生成繁體中文答案，並列明每段答案的出處（文件＋頁數），方便你核對原文。</p>
+
+<h2>點樣問問題</h2>
+<p>喺程式入面輸入問題，撳發送就可以。問問題最好用英文（例如 "What is the current consumption in Deep-sleep mode?"），因為文件本身係英文，英文問題搵到嘅段落最準；答案會用繁體中文顯示。</p>
+<p>例子問題：</p>
+<ul>
+<li>Which GPIO pins are input-only on ESP32?（邊啲 GPIO 係只可以輸入？）</li>
+<li>What is the current consumption in Deep-sleep mode?（Deep-sleep 模式下電流係幾多？）</li>
+<li>What are the strapping pins of ESP32?（ESP32 嘅 strapping pins 係邊啲？）</li>
+</ul>
+
+<h2>點樣核對答案</h2>
+<p>每個答案下面都有「引用來源」表，列出文件名、頁數、檢索分數。撳其中一行，就會顯示嗰段原文，相關句子會以黃色標示，話你知邊句答案出自邊份文件第幾頁。如果文件入面搵唔到答案，程式會標明「未核實」，不會憑空猜測。</p>
+
+<h2>常見問題</h2>
+
+<h3>問：點解答案話「未核實」？</h3>
+<p>答：即係 Espressif 官方文件庫入面搵唔到呢個問題嘅答案。程式唔會估，會直接話你知搵唔到。你可以試下換個問法，或者查返 Espressif 官網文件。</p>
+
+<h3>問：答案嘅數字準唔準？</h3>
+<p>答：答案附有出處（文件＋頁數），請撳引用來源核對原文。涉及電壓、電流、腳位等規格數字，一律以出處文件原文為準。</p>
+
+<h3>問：使唔使上網先用到？</h3>
+<p>答：要。問題要傳送到伺服器搵文件段落同生成答案，冇網絡用唔到。</p>
+
+<h3>問：使唔使開帳號？</h3>
+<p>答：唔使。本程式冇帳號系統，唔會收集姓名、電郵、位置等個人資料。詳情請睇<a href="privacy.html">私隱政策</a>。</p>
+
+<h3>問：答案係咩語言？</h3>
+<p>答：答案用繁體中文顯示。文件原文係英文，引用來源顯示嘅段落原文都係英文。</p>
+
+<h2>聯絡我們</h2>
+<p>有任何問題，請電郵至 <a href="mailto:johnleung53@yahoo.com.hk">johnleung53@yahoo.com.hk</a>（開發者：Koon Hei Leung）。</p>
+</body>
+</html>
